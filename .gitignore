@@ -1,0 +1,18 @@
+# Ignorer l'environnement virtuel
+venv/
+.env
+
+# Ignorer les fichiers cache de Python
+__pycache__/
+*.pyc
+
+# Ignorer les datasets s'ils sont trop lourds (>100Mo)
+# Si votre dossier data fait moins de 100Mo, vous pouvez retirer la ligne ci-dessous
+data/
+
+model/
+.keras
+
+# Ignorer les configurations IDE
+.idea/
+.vscode/
